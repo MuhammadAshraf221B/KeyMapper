@@ -33,8 +33,7 @@ No more switching between keyboard layouts — just **select text + press shortc
 - Example 2:  
   `ةعاشةةشي` → **Muhammad**  
 - Example 3:  
-  `هللا مسب` → **بسم الله**
-
+  **بسم الله** →`هللا مسب` 
 ---
 
 ## 🧑‍💻 Contributing
